@@ -4,8 +4,14 @@ import { runTotal } from "../engine/storage";
 import { PROMPTS_PER_RUN, SECONDS_PER_PROMPT, dayNumber, today } from "../engine/daily";
 import { MAX_PER_PROMPT } from "../engine/tiers";
 import TailCurve from "./TailCurve";
+import { dueCount, type Bank } from "../engine/bank";
+import { depthFor, formatDepth } from "../engine/geology";
+import { useAiStatus } from "../ai/useAi";
 
-export default function Home({ index, saved }: { index: DataIndex; saved: Saved }) {
+export default function Home({ index, saved, bank }: { index: DataIndex; saved: Saved; bank: Bank }) {
+  const ai = useAiStatus();
+  const due = dueCount(bank, Date.now());
+  const words = Object.keys(bank.cards).length;
   const day = today();
   const run = saved.daily[day];
   const done = run?.finished;
@@ -28,16 +34,24 @@ export default function Home({ index, saved }: { index: DataIndex; saved: Saved 
             {PROMPTS_PER_RUN} prompts a day, the same for everyone on this app.
           </li>
           <li>{SECONDS_PER_PROMPT} seconds to name one thing that fits.</li>
-          <li>Obvious answers score little. Rare ones score up to {MAX_PER_PROMPT}.</li>
+          <li>
+            Obvious answers score little. Rare ones score up to {MAX_PER_PROMPT}, and every point digs your stone 20 m
+            deeper.
+          </li>
           <li>Not on the list? Keep trying until the clock runs out.</li>
           <li>After each answer, dive into every word you could have said, with its meaning.</li>
+          <li>The rare words you missed go into your review bank, scheduled by what crowds them out.</li>
           <li>One daily run per day. Endless and packs are for practice.</li>
         </ol>
       </section>
 
       <div className="actions">
         <a className="btn primary big" href="#/daily">
-          {done ? `Today's run: ${total} / ${PROMPTS_PER_RUN * MAX_PER_PROMPT} · review` : run ? "Continue today's run" : "Start today's run"}
+          {done
+            ? `Today's dig: ${formatDepth(depthFor(total))} · review`
+            : run
+              ? "Continue today's dig"
+              : "Start today's dig"}
         </a>
         <span className="muted small">Day #{dayNumber(day)}</span>
       </div>
@@ -55,6 +69,16 @@ export default function Home({ index, saved }: { index: DataIndex; saved: Saved 
         <a className="mode" href="#/packs">
           <strong>Themed packs</strong>
           <span>Drill one area: animals, synonyms, word parts…</span>
+        </a>
+        <a className="mode" href="#/review">
+          <strong>Review{due > 0 ? ` · ${due} due` : ""}</strong>
+          <span>Your missed rare words, most crowded-out first.</span>
+          <span className="muted small">{words} saved</span>
+        </a>
+        <a className="mode" href="#/coach">
+          <strong>Coach &amp; AI</strong>
+          <span>Where you go blank, and which easy words block the rare ones.</span>
+          <span className="muted small">AI: {ai === null ? "…" : ai.on ? (ai.mode === "mock" ? "mock" : "on") : "off"}</span>
         </a>
         <a className="mode" href="#/archive">
           <strong>Archive ⟲</strong>

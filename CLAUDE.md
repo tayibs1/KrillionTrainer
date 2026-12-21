@@ -21,9 +21,13 @@ The wiki next to the code records why it is built the way it is.
 | `npm run build` | Type-check and build `dist/`. |
 | `npm run data` | Rebuild `public/data/` from WordNet + wordfreq (needs the Python venv, see README). |
 
+- Optional AI: a local freellmapi router, reached through `tools/ai-proxy.ts` (Vite middleware). Settings in
+  `.env.local` (git-ignored; template `.env.example`). `FREELLM_MOCK=1` gives canned replies for testing.
+  The AI never judges game answers ([[ai-layer]]).
+
 - Prompt catalogue: `tools/prompts_spec.py`. Expected answers and hand-written fixes: `tools/expected.py`.
 - Data build: `tools/build_data.py` → `public/data/index.json` and `public/data/p/<id>.json`.
-- Engine (pure, tested): `src/engine/`. UI (React): `src/ui/`.
+- Engine (pure, tested): `src/engine/`. UI (React): `src/ui/`. AI tasks: `src/ai/tasks.ts`.
 - After you change the data rules, run `npm run data`, then `npm test`. Both must pass.
 - The app has its own name and look. Do not copy Krillion's name, art, ocean theme or text ([[original-identity]]).
 
@@ -104,7 +108,9 @@ First run `python tools/check_wiki.py .`: it finds the mechanical problems (fron
 ## Constraints
 - Do not copy Krillion's name, artwork, theme, text or prompts. Mechanics are fine; identity is not ([[original-identity]]).
 - Do not play the user's Krillion daily run or accept cookie banners on their behalf when researching the site.
-- All word data stays offline and free: no paid APIs.
+- All word data stays offline and free: no paid APIs. AI is an optional add-on through free tiers, and every AI
+  feature needs an offline fallback.
+- Never commit `.env.local` or any key.
 
 ## Version control
 - After each ingest, file back or lint, commit the changes. The message names the workflow and lists the pages added or changed, for example `ingest: 3 sources, 5 concepts updated`.

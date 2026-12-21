@@ -1,4 +1,4 @@
-import type { Run } from "./types";
+import type { Run, Turn } from "./types";
 
 const KEY = "longtail:v1";
 
@@ -11,9 +11,12 @@ export interface Saved {
   bestEndless: { total: number; count: number } | null;
   /** prompt ids seen recently in endless/pack play, to avoid quick repeats */
   recent: string[];
+  /** every answered prompt, newest last (capped): the coach reads this */
+  log: Turn[];
 }
 
-const EMPTY: Saved = { daily: {}, history: [], bestEndless: null, recent: [] };
+const EMPTY: Saved = { daily: {}, history: [], bestEndless: null, recent: [], log: [] };
+const LOG_CAP = 400;
 const HISTORY_CAP = 50;
 const RECENT_CAP = 120;
 
@@ -36,11 +39,15 @@ export function load(kv: KV | null = store()): Saved {
     const raw = kv.getItem(KEY);
     if (!raw) return structuredClone(EMPTY);
     const v = JSON.parse(raw) as Partial<Saved>;
+    const daily = v.daily && typeof v.daily === "object" ? v.daily : {};
+    const history = Array.isArray(v.history) ? v.history : [];
     return {
-      daily: v.daily && typeof v.daily === "object" ? v.daily : {},
-      history: Array.isArray(v.history) ? v.history : [],
+      daily,
+      history,
       bestEndless: v.bestEndless ?? null,
       recent: Array.isArray(v.recent) ? v.recent : [],
+      // saves from before the log existed: start it from the runs
+      log: Array.isArray(v.log) ? v.log : [...Object.values(daily), ...history].flatMap((r) => r.turns).slice(-LOG_CAP),
     };
   } catch {
     return structuredClone(EMPTY);
@@ -77,4 +84,9 @@ export function recordRun(s: Saved, run: Run): Saved {
   const seen = run.turns.map((t) => t.promptId);
   next.recent = [...seen, ...next.recent.filter((id) => !seen.includes(id))].slice(0, RECENT_CAP);
   return next;
+}
+
+/** Add one answered prompt to the log. */
+export function recordTurn(s: Saved, turn: Turn): Saved {
+  return { ...s, log: [...s.log, turn].slice(-LOG_CAP) };
 }

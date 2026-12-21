@@ -1,10 +1,12 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import type { PromptData, Turn } from "../engine/types";
 import { tierFor, worthLearning } from "../engine/tiers";
 import { SECONDS_PER_PROMPT } from "../engine/daily";
 import TailCurve, { type Marker } from "./TailCurve";
 import WordCard from "./WordCard";
 import DeepDive from "./DeepDive";
+import SemanticMaps from "./SemanticMap";
+import { targetsFor } from "../engine/bank";
 
 /** The screen after each prompt: what you scored, what it means, and what you could have said. */
 export default function Reveal({
@@ -21,12 +23,6 @@ export default function Reveal({
   onEnd?: () => void;
 }) {
   const [dive, setDive] = useState(false);
-  const nextRef = useRef<HTMLButtonElement>(null);
-  // show the result from the top, with the Next button ready for the keyboard
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    nextRef.current?.focus({ preventScroll: true });
-  }, [turn]);
   const yours = turn.key ? data.answers.find((a) => a.k === turn.key) : undefined;
   const gem = data.gem ? data.answers.find((a) => a.k === data.gem) : undefined;
   // Usable words that would have beaten your score.
@@ -35,6 +31,7 @@ export default function Reveal({
     3,
   );
   const tier = tierFor(turn.score);
+  const targets = targetsFor(turn, data);
 
   const markers: Marker[] = [];
   if (gem && gem.k !== yours?.k) markers.push({ score: gem.s, label: `◆ ${gem.w}`, kind: "gem" });
@@ -45,22 +42,16 @@ export default function Reveal({
       <div className="card result">
         <p className="prompt-pre">{data.text}</p>
         {yours ? (
-          <>
-            <div className="points">
-              <span className={`pts t-text-${tier.id}`}>+{turn.score}</span>
-              <span className={`badge t-${tier.id}`}>{tier.name}</span>
-            </div>
-            {turn.typed && turn.typed.toLowerCase() !== yours.w.toLowerCase() && (
-              <p className="muted small">
-                You typed “{turn.typed}”, counted as <strong>{yours.w}</strong>.
-              </p>
-            )}
-          </>
+          <h3>
+            You said <span className={`t-text-${tier.id}`}>{yours.w}</span> · {turn.score} points
+          </h3>
         ) : (
-          <div className="points">
-            <span className="pts zero">+0</span>
-            <span className="badge">{turn.ms >= SECONDS_PER_PROMPT * 1000 - 100 ? "Time's up" : "Passed"}</span>
-          </div>
+          <h3>{turn.ms >= SECONDS_PER_PROMPT * 1000 - 100 ? "Time ran out" : "You passed"}</h3>
+        )}
+        {yours && turn.typed && turn.typed.toLowerCase() !== yours.w.toLowerCase() && (
+          <p className="muted small">
+            You typed “{turn.typed}”, counted as <strong>{yours.w}</strong>.
+          </p>
         )}
         {turn.misses.length > 0 && (
           <p className="muted small">Not on the list: {turn.misses.map((m) => `“${m}”`).join(", ")}</p>
@@ -81,6 +72,16 @@ export default function Reveal({
         </div>
       )}
 
+      {targets.length > 0 && (
+        <>
+          <SemanticMaps targets={targets} data={data} said={yours?.w} />
+          <p className="muted small bank-note">
+            {targets.map((t) => t.w).join(", ")} {targets.length === 1 ? "is" : "are"} in your <a href="#/review">review bank</a>{" "}
+            now. Words you crowd out with an easy answer come back first.
+          </p>
+        </>
+      )}
+
       <div className="reveal-actions">
         <button className="btn" onClick={() => setDive((d) => !d)} aria-expanded={dive}>
           {dive ? "Close deep dive" : `Deep dive · all ${data.answers.length.toLocaleString()} answers`}
@@ -90,7 +91,7 @@ export default function Reveal({
             End run
           </button>
         )}
-        <button className="btn primary" onClick={onNext} ref={nextRef}>
+        <button className="btn primary" onClick={onNext}>
           {nextLabel}
         </button>
       </div>
