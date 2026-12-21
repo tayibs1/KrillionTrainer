@@ -1,0 +1,806 @@
+{
+ "way-walk": [
+  "stroll",
+  "amble",
+  "saunter",
+  "stride",
+  "trudge",
+  "march",
+  "wander",
+  "hike",
+  "plod",
+  "tiptoe",
+  "stagger",
+  "limp",
+  "waddle",
+  "strut",
+  "ramble",
+  "roam"
+ ],
+ "way-run": [
+  "sprint",
+  "jog",
+  "dash",
+  "race",
+  "gallop",
+  "scurry",
+  "scamper",
+  "bolt",
+  "trot",
+  "lope",
+  "hurry"
+ ],
+ "way-talk": [
+  "whisper",
+  "mumble",
+  "mutter",
+  "shout",
+  "chat",
+  "babble",
+  "stammer",
+  "stutter",
+  "drawl",
+  "lecture",
+  "gossip",
+  "murmur",
+  "prattle"
+ ],
+ "way-look": [
+  "stare",
+  "gaze",
+  "glance",
+  "peek",
+  "peer",
+  "glare",
+  "squint",
+  "gawk",
+  "ogle",
+  "scan",
+  "glimpse",
+  "observe",
+  "watch",
+  "survey",
+  "inspect"
+ ],
+ "way-eat": [
+  "devour",
+  "gobble",
+  "nibble",
+  "munch",
+  "chew",
+  "graze",
+  "feast",
+  "gorge",
+  "wolf",
+  "dine",
+  "snack"
+ ],
+ "way-drink": [
+  "sip",
+  "gulp",
+  "swig",
+  "guzzle",
+  "slurp",
+  "quaff",
+  "swill",
+  "imbibe"
+ ],
+ "way-laugh": [
+  "giggle",
+  "chuckle",
+  "chortle",
+  "snicker",
+  "cackle",
+  "guffaw",
+  "titter",
+  "snigger"
+ ],
+ "way-cry": [
+  "weep",
+  "sob",
+  "wail",
+  "whimper",
+  "bawl",
+  "blubber",
+  "snivel"
+ ],
+ "way-throw": [
+  "toss",
+  "hurl",
+  "fling",
+  "chuck",
+  "lob",
+  "pitch",
+  "sling",
+  "cast",
+  "heave"
+ ],
+ "way-hit": [
+  "punch",
+  "slap",
+  "smack",
+  "strike",
+  "whack",
+  "thump",
+  "kick",
+  "smash",
+  "bash",
+  "wallop",
+  "swat",
+  "clout"
+ ],
+ "way-cut": [
+  "slice",
+  "chop",
+  "dice",
+  "carve",
+  "mince",
+  "snip",
+  "trim",
+  "slash",
+  "saw",
+  "sever",
+  "shear",
+  "hack"
+ ],
+ "way-cook": [
+  "bake",
+  "fry",
+  "boil",
+  "roast",
+  "grill",
+  "steam",
+  "poach",
+  "simmer",
+  "saute",
+  "broil",
+  "braise",
+  "stew",
+  "toast"
+ ],
+ "way-steal": [
+  "rob",
+  "pinch",
+  "nick",
+  "swipe",
+  "pilfer",
+  "filch",
+  "embezzle",
+  "shoplift",
+  "loot",
+  "plunder",
+  "burgle",
+  "nick"
+ ],
+ "way-jump": [
+  "leap",
+  "hop",
+  "bound",
+  "spring",
+  "vault",
+  "skip",
+  "hurdle",
+  "pounce"
+ ],
+ "way-kill": [
+  "murder",
+  "slay",
+  "assassinate",
+  "execute",
+  "slaughter",
+  "massacre",
+  "butcher",
+  "strangle",
+  "drown",
+  "poison"
+ ],
+ "way-criticize": [
+  "scold",
+  "berate",
+  "rebuke",
+  "reprimand",
+  "condemn",
+  "chide",
+  "lambaste",
+  "castigate",
+  "admonish",
+  "censure"
+ ],
+ "way-praise": [
+  "compliment",
+  "applaud",
+  "laud",
+  "commend",
+  "acclaim",
+  "extol",
+  "flatter",
+  "hail",
+  "glorify"
+ ],
+ "way-deceive": [
+  "fool",
+  "con",
+  "cheat",
+  "dupe",
+  "swindle",
+  "mislead",
+  "hoodwink",
+  "bamboozle",
+  "delude"
+ ],
+ "way-complain": [
+  "grumble",
+  "moan",
+  "whine",
+  "gripe",
+  "protest",
+  "whinge",
+  "grouse",
+  "carp",
+  "bellyache",
+  "whinge"
+ ],
+ "way-shout": [
+  "yell",
+  "scream",
+  "bellow",
+  "holler",
+  "roar",
+  "shriek",
+  "bawl"
+ ],
+ "way-pull": [
+  "drag",
+  "tug",
+  "haul",
+  "yank",
+  "tow",
+  "heave",
+  "jerk"
+ ],
+ "way-push": [
+  "shove",
+  "press",
+  "nudge",
+  "thrust",
+  "ram",
+  "propel",
+  "elbow",
+  "jostle"
+ ],
+ "way-shake": [
+  "shiver",
+  "quiver",
+  "vibrate",
+  "rattle",
+  "wobble",
+  "quake",
+  "shudder",
+  "jiggle"
+ ],
+ "way-clean": [
+  "wash",
+  "scrub",
+  "wipe",
+  "mop",
+  "sweep",
+  "rinse",
+  "dust",
+  "polish",
+  "vacuum",
+  "scour",
+  "launder"
+ ],
+ "way-annoy": [
+  "irritate",
+  "bother",
+  "pester",
+  "nag",
+  "bug",
+  "vex",
+  "irk",
+  "harass",
+  "tease",
+  "provoke",
+  "needle",
+  "rile",
+  "exasperate"
+ ],
+ "way-move": [
+  "rush",
+  "dash",
+  "race",
+  "hurry",
+  "zoom",
+  "dart",
+  "speed",
+  "hasten",
+  "scurry",
+  "bolt"
+ ],
+ "way-sing": [
+  "hum",
+  "croon",
+  "chant",
+  "warble",
+  "yodel",
+  "serenade",
+  "trill"
+ ],
+ "way-think": [
+  "ponder",
+  "consider",
+  "reflect",
+  "contemplate",
+  "muse",
+  "deliberate",
+  "ruminate",
+  "mull",
+  "meditate",
+  "wonder"
+ ],
+ "way-smile": [
+  "grimace",
+  "frown",
+  "scowl",
+  "smile",
+  "grin",
+  "pout",
+  "sneer",
+  "smirk",
+  "wince"
+ ],
+ "way-break": [
+  "shatter",
+  "smash",
+  "crack",
+  "snap",
+  "split",
+  "fracture",
+  "crush",
+  "splinter",
+  "burst"
+ ],
+ "way-sleep": [
+  "nap",
+  "doze",
+  "snooze",
+  "slumber",
+  "hibernate",
+  "kip",
+  "drowse",
+  "catnap"
+ ],
+ "way-ask": [
+  "beg",
+  "request",
+  "plead",
+  "implore",
+  "beseech",
+  "demand",
+  "petition",
+  "entreat"
+ ],
+ "way-argue": [
+  "quarrel",
+  "bicker",
+  "squabble",
+  "debate",
+  "dispute",
+  "row",
+  "wrangle",
+  "feud",
+  "row"
+ ],
+ "way-persuade": [
+  "convince",
+  "coax",
+  "cajole",
+  "induce",
+  "wheedle",
+  "sway",
+  "entice",
+  "urge",
+  "sway",
+  "urge"
+ ],
+ "way-injure": [
+  "wound",
+  "harm",
+  "bruise",
+  "maim",
+  "cripple",
+  "sprain"
+ ],
+ "happy": [
+  "cheerful",
+  "joyful",
+  "glad",
+  "content",
+  "delighted",
+  "elated",
+  "jolly",
+  "merry",
+  "ecstatic",
+  "thrilled",
+  "jubilant",
+  "upbeat",
+  "blissful",
+  "euphoric",
+  "overjoyed",
+  "gleeful",
+  "jovial"
+ ],
+ "sad": [
+  "unhappy",
+  "miserable",
+  "gloomy",
+  "depressed",
+  "sorrowful",
+  "melancholy",
+  "glum",
+  "mournful",
+  "downcast",
+  "dejected",
+  "forlorn",
+  "despondent"
+ ],
+ "big": [
+  "large",
+  "huge",
+  "enormous",
+  "giant",
+  "massive",
+  "vast",
+  "immense",
+  "gigantic",
+  "colossal",
+  "mammoth",
+  "gargantuan",
+  "titanic"
+ ],
+ "small": [
+  "tiny",
+  "little",
+  "minute",
+  "miniature",
+  "petite",
+  "compact",
+  "diminutive",
+  "minuscule",
+  "teeny"
+ ],
+ "angry": [
+  "furious",
+  "mad",
+  "irate",
+  "livid",
+  "enraged",
+  "cross",
+  "irritated",
+  "annoyed",
+  "incensed",
+  "fuming",
+  "fuming"
+ ],
+ "brave": [
+  "courageous",
+  "bold",
+  "fearless",
+  "daring",
+  "heroic",
+  "valiant",
+  "intrepid",
+  "gallant",
+  "plucky",
+  "dauntless"
+ ],
+ "afraid": [
+  "scared",
+  "frightened",
+  "fearful",
+  "terrified",
+  "petrified",
+  "anxious",
+  "nervous",
+  "timid",
+  "petrified"
+ ],
+ "smart": [
+  "intelligent",
+  "clever",
+  "bright",
+  "brilliant",
+  "wise",
+  "brainy",
+  "shrewd",
+  "astute"
+ ],
+ "stupid": [
+  "dumb",
+  "foolish",
+  "idiotic",
+  "silly",
+  "dim",
+  "dense",
+  "thick",
+  "brainless"
+ ],
+ "beautiful": [
+  "pretty",
+  "lovely",
+  "attractive",
+  "gorgeous",
+  "stunning",
+  "handsome",
+  "elegant",
+  "exquisite"
+ ],
+ "ugly": [
+  "hideous",
+  "unattractive",
+  "unsightly",
+  "grotesque"
+ ],
+ "fast": [
+  "quick",
+  "rapid",
+  "swift",
+  "speedy",
+  "hasty",
+  "brisk"
+ ],
+ "slow": [
+  "sluggish",
+  "leisurely",
+  "unhurried",
+  "gradual"
+ ],
+ "old": [
+  "ancient",
+  "elderly",
+  "aged",
+  "antique",
+  "vintage",
+  "vintage"
+ ],
+ "new": [
+  "fresh",
+  "modern",
+  "novel",
+  "recent"
+ ],
+ "rich": [
+  "wealthy",
+  "affluent",
+  "prosperous",
+  "loaded"
+ ],
+ "poor": [
+  "impoverished",
+  "needy",
+  "penniless",
+  "destitute",
+  "broke"
+ ],
+ "strong": [
+  "powerful",
+  "mighty",
+  "sturdy",
+  "robust",
+  "tough",
+  "muscular"
+ ],
+ "weak": [
+  "feeble",
+  "frail",
+  "fragile",
+  "flimsy"
+ ],
+ "hot": [
+  "warm",
+  "boiling",
+  "scorching",
+  "sweltering",
+  "boiling"
+ ],
+ "cold": [
+  "chilly",
+  "freezing",
+  "icy",
+  "frosty",
+  "frigid",
+  "freezing"
+ ],
+ "funny": [
+  "hilarious",
+  "comical",
+  "amusing",
+  "witty",
+  "humorous"
+ ],
+ "boring": [
+  "dull",
+  "tedious",
+  "tiresome",
+  "monotonous",
+  "dreary"
+ ],
+ "quiet": [
+  "silent",
+  "hushed",
+  "soft",
+  "peaceful"
+ ],
+ "loud": [
+  "noisy",
+  "deafening",
+  "booming",
+  "thunderous"
+ ],
+ "honest": [
+  "truthful",
+  "sincere",
+  "genuine",
+  "frank"
+ ],
+ "evil": [
+  "wicked",
+  "sinful",
+  "vile",
+  "malicious"
+ ],
+ "kind": [
+  "generous",
+  "gentle",
+  "caring",
+  "considerate",
+  "compassionate"
+ ],
+ "proud": [
+  "arrogant",
+  "haughty",
+  "conceited",
+  "smug"
+ ],
+ "strange": [
+  "weird",
+  "odd",
+  "peculiar",
+  "bizarre",
+  "unusual"
+ ],
+ "dirty": [
+  "filthy",
+  "grimy",
+  "muddy",
+  "soiled"
+ ],
+ "clean": [
+  "spotless",
+  "pristine",
+  "immaculate",
+  "tidy"
+ ],
+ "difficult": [
+  "hard",
+  "tough",
+  "challenging",
+  "tricky",
+  "arduous"
+ ],
+ "easy": [
+  "simple",
+  "effortless",
+  "straightforward"
+ ],
+ "important": [
+  "significant",
+  "crucial",
+  "vital",
+  "essential"
+ ],
+ "thin": [
+  "slim",
+  "slender",
+  "skinny",
+  "lean",
+  "scrawny"
+ ],
+ "fat": [
+  "obese",
+  "plump",
+  "chubby",
+  "stout",
+  "portly"
+ ],
+ "wet": [
+  "damp",
+  "soaked",
+  "soggy",
+  "moist",
+  "drenched",
+  "soaked"
+ ],
+ "dry": [
+  "arid",
+  "parched"
+ ],
+ "tired": [
+  "exhausted",
+  "weary",
+  "sleepy",
+  "drained",
+  "fatigued"
+ ],
+ "calm": [
+  "peaceful",
+  "serene",
+  "tranquil",
+  "placid",
+  "relaxed"
+ ],
+ "bright": [
+  "shiny",
+  "brilliant",
+  "radiant",
+  "vivid",
+  "dazzling"
+ ],
+ "dark": [
+  "dim",
+  "gloomy",
+  "murky",
+  "shadowy"
+ ],
+ "famous": [
+  "renowned",
+  "celebrated",
+  "well-known",
+  "notable",
+  "eminent"
+ ],
+ "friendly": [
+  "amiable",
+  "sociable",
+  "genial",
+  "cordial",
+  "affable"
+ ],
+ "rude": [
+  "impolite",
+  "insolent",
+  "impertinent",
+  "discourteous"
+ ],
+ "shy": [
+  "timid",
+  "bashful",
+  "reserved"
+ ],
+ "crazy": [
+  "insane",
+  "mad",
+  "deranged",
+  "lunatic"
+ ],
+ "good": [
+  "excellent",
+  "great",
+  "fine",
+  "superb"
+ ],
+ "bad": [
+  "awful",
+  "terrible",
+  "dreadful",
+  "poor"
+ ],
+ "drunk": [
+  "intoxicated",
+  "tipsy",
+  "inebriated",
+  "sloshed",
+  "plastered"
+ ]
+}

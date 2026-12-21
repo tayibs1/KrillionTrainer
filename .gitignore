@@ -1,0 +1,8 @@
+node_modules/
+dist/
+tools/.venv/
+tools/nltk_data/
+__pycache__/
+.obsidian/workspace*.json
+.trash/
+.DS_Store

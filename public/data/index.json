@@ -1,0 +1,1748 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "id": "animals",
+   "name": "Animals",
+   "blurb": "Beasts, birds, bugs and things in the sea.",
+   "count": 26
+  },
+  {
+   "id": "food",
+   "name": "Food & drink",
+   "blurb": "Kitchens, menus and bars.",
+   "count": 22
+  },
+  {
+   "id": "nature",
+   "name": "Nature & science",
+   "blurb": "Plants, rocks, weather and the sky.",
+   "count": 17
+  },
+  {
+   "id": "things",
+   "name": "Things",
+   "blurb": "Objects, clothes, vehicles and buildings.",
+   "count": 22
+  },
+  {
+   "id": "people",
+   "name": "People",
+   "blurb": "Jobs, roles and the words we call each other.",
+   "count": 14
+  },
+  {
+   "id": "ideas",
+   "name": "Ideas & culture",
+   "blurb": "Arts, games, systems and big abstract nouns.",
+   "count": 22
+  },
+  {
+   "id": "shades",
+   "name": "Shades of meaning",
+   "blurb": "Synonyms: say the same thing in a rarer way.",
+   "count": 51
+  },
+  {
+   "id": "ways",
+   "name": "Ways to do it",
+   "blurb": "Precise verbs for everyday actions.",
+   "count": 35
+  },
+  {
+   "id": "parts",
+   "name": "Word parts",
+   "blurb": "Prefixes and suffixes from Greek and Latin.",
+   "count": 32
+  }
+ ],
+ "prompts": [
+  {
+   "id": "fish",
+   "text": "a fish",
+   "pack": "animals",
+   "kind": "category",
+   "n": 855
+  },
+  {
+   "id": "bird",
+   "text": "a bird",
+   "pack": "animals",
+   "kind": "category",
+   "n": 1217
+  },
+  {
+   "id": "dog-breed",
+   "text": "a dog breed",
+   "pack": "animals",
+   "kind": "category",
+   "n": 269
+  },
+  {
+   "id": "snake",
+   "text": "a snake",
+   "pack": "animals",
+   "kind": "category",
+   "n": 150
+  },
+  {
+   "id": "lizard",
+   "text": "a lizard",
+   "pack": "animals",
+   "kind": "category",
+   "n": 90
+  },
+  {
+   "id": "insect",
+   "text": "an insect",
+   "pack": "animals",
+   "kind": "category",
+   "n": 672
+  },
+  {
+   "id": "beetle",
+   "text": "a beetle",
+   "pack": "animals",
+   "kind": "category",
+   "n": 96
+  },
+  {
+   "id": "butterfly",
+   "text": "a butterfly or moth",
+   "pack": "animals",
+   "kind": "category",
+   "n": 148
+  },
+  {
+   "id": "shark",
+   "text": "a shark",
+   "pack": "animals",
+   "kind": "category",
+   "n": 60
+  },
+  {
+   "id": "whale",
+   "text": "a whale or dolphin",
+   "pack": "animals",
+   "kind": "category",
+   "n": 58
+  },
+  {
+   "id": "monkey",
+   "text": "a monkey or ape",
+   "pack": "animals",
+   "kind": "category",
+   "n": 80
+  },
+  {
+   "id": "rodent",
+   "text": "a rodent",
+   "pack": "animals",
+   "kind": "category",
+   "n": 184
+  },
+  {
+   "id": "deer",
+   "text": "a deer or antelope",
+   "pack": "animals",
+   "kind": "category",
+   "n": 83
+  },
+  {
+   "id": "duck",
+   "text": "a duck, goose or swan",
+   "pack": "animals",
+   "kind": "category",
+   "n": 101
+  },
+  {
+   "id": "parrot",
+   "text": "a parrot",
+   "pack": "animals",
+   "kind": "category",
+   "n": 33
+  },
+  {
+   "id": "bird-of-prey",
+   "text": "a bird of prey",
+   "pack": "animals",
+   "kind": "category",
+   "n": 112
+  },
+  {
+   "id": "spider",
+   "text": "a spider or other arachnid",
+   "pack": "animals",
+   "kind": "category",
+   "n": 49
+  },
+  {
+   "id": "crustacean",
+   "text": "a crustacean",
+   "pack": "animals",
+   "kind": "category",
+   "n": 101
+  },
+  {
+   "id": "mollusk",
+   "text": "a mollusc",
+   "pack": "animals",
+   "kind": "category",
+   "n": 127
+  },
+  {
+   "id": "horse",
+   "text": "a horse breed or type",
+   "pack": "animals",
+   "kind": "category",
+   "n": 120
+  },
+  {
+   "id": "cattle",
+   "text": "a breed of cattle",
+   "pack": "animals",
+   "kind": "category",
+   "n": 45
+  },
+  {
+   "id": "frog",
+   "text": "a frog or toad",
+   "pack": "animals",
+   "kind": "category",
+   "n": 61
+  },
+  {
+   "id": "dinosaur",
+   "text": "a dinosaur",
+   "pack": "animals",
+   "kind": "category",
+   "n": 80
+  },
+  {
+   "id": "cat-family",
+   "text": "a wild cat",
+   "pack": "animals",
+   "kind": "category",
+   "n": 55
+  },
+  {
+   "id": "marsupial",
+   "text": "a marsupial",
+   "pack": "animals",
+   "kind": "category",
+   "n": 62
+  },
+  {
+   "id": "songbird",
+   "text": "a songbird",
+   "pack": "animals",
+   "kind": "category",
+   "n": 343
+  },
+  {
+   "id": "fruit",
+   "text": "a fruit",
+   "pack": "food",
+   "kind": "category",
+   "n": 295
+  },
+  {
+   "id": "vegetable",
+   "text": "a vegetable",
+   "pack": "food",
+   "kind": "category",
+   "n": 281
+  },
+  {
+   "id": "cheese",
+   "text": "a cheese",
+   "pack": "food",
+   "kind": "category",
+   "n": 53
+  },
+  {
+   "id": "bread",
+   "text": "a type of bread",
+   "pack": "food",
+   "kind": "category",
+   "n": 163
+  },
+  {
+   "id": "pasta",
+   "text": "a type of pasta",
+   "pack": "food",
+   "kind": "category",
+   "n": 34
+  },
+  {
+   "id": "herb",
+   "text": "a cooking herb",
+   "pack": "food",
+   "kind": "category",
+   "n": 42
+  },
+  {
+   "id": "spice",
+   "text": "a spice",
+   "pack": "food",
+   "kind": "category",
+   "n": 13
+  },
+  {
+   "id": "sauce",
+   "text": "a sauce",
+   "pack": "food",
+   "kind": "category",
+   "n": 108
+  },
+  {
+   "id": "cake",
+   "text": "a cake",
+   "pack": "food",
+   "kind": "category",
+   "n": 137
+  },
+  {
+   "id": "cookie",
+   "text": "a biscuit or cookie",
+   "pack": "food",
+   "kind": "category",
+   "n": 38
+  },
+  {
+   "id": "dessert",
+   "text": "a dessert",
+   "pack": "food",
+   "kind": "category",
+   "n": 78
+  },
+  {
+   "id": "soup",
+   "text": "a soup",
+   "pack": "food",
+   "kind": "category",
+   "n": 57
+  },
+  {
+   "id": "cocktail",
+   "text": "a cocktail",
+   "pack": "food",
+   "kind": "category",
+   "n": 28
+  },
+  {
+   "id": "wine",
+   "text": "a wine",
+   "pack": "food",
+   "kind": "category",
+   "n": 91
+  },
+  {
+   "id": "beer",
+   "text": "a beer or ale",
+   "pack": "food",
+   "kind": "category",
+   "n": 29
+  },
+  {
+   "id": "liqueur",
+   "text": "a liqueur or spirit",
+   "pack": "food",
+   "kind": "category",
+   "n": 91
+  },
+  {
+   "id": "nut",
+   "text": "an edible nut",
+   "pack": "food",
+   "kind": "category",
+   "n": 39
+  },
+  {
+   "id": "sausage",
+   "text": "a sausage",
+   "pack": "food",
+   "kind": "category",
+   "n": 31
+  },
+  {
+   "id": "candy",
+   "text": "a sweet or candy",
+   "pack": "food",
+   "kind": "category",
+   "n": 82
+  },
+  {
+   "id": "shellfish",
+   "text": "a shellfish you can eat",
+   "pack": "food",
+   "kind": "category",
+   "n": 54
+  },
+  {
+   "id": "dish",
+   "text": "a dish (a prepared meal)",
+   "pack": "food",
+   "kind": "category",
+   "n": 423
+  },
+  {
+   "id": "cut-of-meat",
+   "text": "a cut of meat",
+   "pack": "food",
+   "kind": "category",
+   "n": 121
+  },
+  {
+   "id": "tree",
+   "text": "a tree",
+   "pack": "nature",
+   "kind": "category",
+   "n": 1820
+  },
+  {
+   "id": "flower",
+   "text": "a flower",
+   "pack": "nature",
+   "kind": "category",
+   "n": 637
+  },
+  {
+   "id": "shrub",
+   "text": "a shrub or bush",
+   "pack": "nature",
+   "kind": "category",
+   "n": 1328
+  },
+  {
+   "id": "fungus",
+   "text": "a mushroom or fungus",
+   "pack": "nature",
+   "kind": "category",
+   "n": 260
+  },
+  {
+   "id": "gem",
+   "text": "a gemstone",
+   "pack": "nature",
+   "kind": "category",
+   "n": 68
+  },
+  {
+   "id": "mineral",
+   "text": "a mineral",
+   "pack": "nature",
+   "kind": "category",
+   "n": 335
+  },
+  {
+   "id": "rock",
+   "text": "a type of rock",
+   "pack": "nature",
+   "kind": "category",
+   "n": 93
+  },
+  {
+   "id": "wind",
+   "text": "a wind",
+   "pack": "nature",
+   "kind": "category",
+   "n": 88
+  },
+  {
+   "id": "storm",
+   "text": "a storm",
+   "pack": "nature",
+   "kind": "category",
+   "n": 30
+  },
+  {
+   "id": "cloud",
+   "text": "a type of cloud",
+   "pack": "nature",
+   "kind": "category",
+   "n": 29
+  },
+  {
+   "id": "body-of-water",
+   "text": "a body of water",
+   "pack": "nature",
+   "kind": "category",
+   "n": 95
+  },
+  {
+   "id": "element",
+   "text": "a chemical element",
+   "pack": "nature",
+   "kind": "category",
+   "n": 232
+  },
+  {
+   "id": "star",
+   "text": "a type of star or celestial body",
+   "pack": "nature",
+   "kind": "category",
+   "n": 51
+  },
+  {
+   "id": "disease",
+   "text": "a disease",
+   "pack": "nature",
+   "kind": "category",
+   "n": 985
+  },
+  {
+   "id": "bone",
+   "text": "a bone",
+   "pack": "nature",
+   "kind": "category",
+   "n": 230
+  },
+  {
+   "id": "muscle",
+   "text": "a muscle",
+   "pack": "nature",
+   "kind": "category",
+   "n": 138
+  },
+  {
+   "id": "color",
+   "text": "a colour",
+   "pack": "nature",
+   "kind": "category",
+   "n": 154
+  },
+  {
+   "id": "instrument",
+   "text": "a musical instrument",
+   "pack": "things",
+   "kind": "category",
+   "n": 282
+  },
+  {
+   "id": "weapon",
+   "text": "a weapon",
+   "pack": "things",
+   "kind": "category",
+   "n": 285
+  },
+  {
+   "id": "sword",
+   "text": "a sword or blade weapon",
+   "pack": "things",
+   "kind": "category",
+   "n": 33
+  },
+  {
+   "id": "hat",
+   "text": "a hat",
+   "pack": "things",
+   "kind": "category",
+   "n": 70
+  },
+  {
+   "id": "shoe",
+   "text": "a shoe or boot",
+   "pack": "things",
+   "kind": "category",
+   "n": 76
+  },
+  {
+   "id": "coat",
+   "text": "a coat or jacket",
+   "pack": "things",
+   "kind": "category",
+   "n": 83
+  },
+  {
+   "id": "dress",
+   "text": "a dress or skirt",
+   "pack": "things",
+   "kind": "category",
+   "n": 49
+  },
+  {
+   "id": "fabric",
+   "text": "a fabric",
+   "pack": "things",
+   "kind": "category",
+   "n": 252
+  },
+  {
+   "id": "furniture",
+   "text": "a piece of furniture",
+   "pack": "things",
+   "kind": "category",
+   "n": 266
+  },
+  {
+   "id": "seat",
+   "text": "something to sit on",
+   "pack": "things",
+   "kind": "category",
+   "n": 94
+  },
+  {
+   "id": "boat",
+   "text": "a boat or ship",
+   "pack": "things",
+   "kind": "category",
+   "n": 202
+  },
+  {
+   "id": "car",
+   "text": "a type of car",
+   "pack": "things",
+   "kind": "category",
+   "n": 71
+  },
+  {
+   "id": "aircraft",
+   "text": "an aircraft",
+   "pack": "things",
+   "kind": "category",
+   "n": 94
+  },
+  {
+   "id": "hand-tool",
+   "text": "a hand tool",
+   "pack": "things",
+   "kind": "category",
+   "n": 222
+  },
+  {
+   "id": "knife",
+   "text": "a knife",
+   "pack": "things",
+   "kind": "category",
+   "n": 40
+  },
+  {
+   "id": "vessel",
+   "text": "a container for liquid",
+   "pack": "things",
+   "kind": "category",
+   "n": 229
+  },
+  {
+   "id": "building",
+   "text": "a type of building",
+   "pack": "things",
+   "kind": "category",
+   "n": 419
+  },
+  {
+   "id": "dwelling",
+   "text": "a type of home",
+   "pack": "things",
+   "kind": "category",
+   "n": 98
+  },
+  {
+   "id": "room",
+   "text": "a room",
+   "pack": "things",
+   "kind": "category",
+   "n": 294
+  },
+  {
+   "id": "jewelry",
+   "text": "a piece of jewellery",
+   "pack": "things",
+   "kind": "category",
+   "n": 58
+  },
+  {
+   "id": "toy",
+   "text": "a toy",
+   "pack": "things",
+   "kind": "category",
+   "n": 81
+  },
+  {
+   "id": "carriage",
+   "text": "a carriage or cart",
+   "pack": "things",
+   "kind": "category",
+   "n": 67
+  },
+  {
+   "id": "scientist",
+   "text": "a kind of scientist",
+   "pack": "people",
+   "kind": "category",
+   "n": 168
+  },
+  {
+   "id": "musician",
+   "text": "a kind of musician",
+   "pack": "people",
+   "kind": "category",
+   "n": 108
+  },
+  {
+   "id": "ruler",
+   "text": "a ruler or royal title",
+   "pack": "people",
+   "kind": "category",
+   "n": 113
+  },
+  {
+   "id": "criminal",
+   "text": "a criminal",
+   "pack": "people",
+   "kind": "category",
+   "n": 183
+  },
+  {
+   "id": "fool",
+   "text": "a word for a fool",
+   "pack": "people",
+   "kind": "category",
+   "n": 78
+  },
+  {
+   "id": "unpleasant",
+   "text": "a word for an unpleasant person",
+   "pack": "people",
+   "kind": "category",
+   "n": 244
+  },
+  {
+   "id": "liar",
+   "text": "a word for a liar or cheat",
+   "pack": "people",
+   "kind": "category",
+   "n": 94
+  },
+  {
+   "id": "clergy",
+   "text": "a member of the clergy",
+   "pack": "people",
+   "kind": "category",
+   "n": 116
+  },
+  {
+   "id": "soldier",
+   "text": "a kind of soldier",
+   "pack": "people",
+   "kind": "category",
+   "n": 67
+  },
+  {
+   "id": "sailor",
+   "text": "a kind of sailor",
+   "pack": "people",
+   "kind": "category",
+   "n": 48
+  },
+  {
+   "id": "artist",
+   "text": "a kind of artist",
+   "pack": "people",
+   "kind": "category",
+   "n": 96
+  },
+  {
+   "id": "writer",
+   "text": "a kind of writer",
+   "pack": "people",
+   "kind": "category",
+   "n": 93
+  },
+  {
+   "id": "relative",
+   "text": "a relative (family member)",
+   "pack": "people",
+   "kind": "category",
+   "n": 282
+  },
+  {
+   "id": "enthusiast",
+   "text": "a word for an enthusiast or fan",
+   "pack": "people",
+   "kind": "category",
+   "n": 17
+  },
+  {
+   "id": "emotion",
+   "text": "an emotion",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 262
+  },
+  {
+   "id": "phobia",
+   "text": "a phobia",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 38
+  },
+  {
+   "id": "government",
+   "text": "a form of government",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 40
+  },
+  {
+   "id": "figure-of-speech",
+   "text": "a figure of speech",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 72
+  },
+  {
+   "id": "poem",
+   "text": "a type of poem",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 55
+  },
+  {
+   "id": "dance",
+   "text": "a dance",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 150
+  },
+  {
+   "id": "sport",
+   "text": "a sport",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 243
+  },
+  {
+   "id": "game",
+   "text": "a board or card game",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 121
+  },
+  {
+   "id": "martial-art",
+   "text": "a martial art",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 12
+  },
+  {
+   "id": "music-genre",
+   "text": "a genre of music",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 135
+  },
+  {
+   "id": "language",
+   "text": "a language",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 995
+  },
+  {
+   "id": "doctrine",
+   "text": "a philosophy or belief system",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 197
+  },
+  {
+   "id": "science",
+   "text": "a branch of science",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 614
+  },
+  {
+   "id": "medicine",
+   "text": "a branch of medicine",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 109
+  },
+  {
+   "id": "noise",
+   "text": "a word for a noise",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 109
+  },
+  {
+   "id": "shape",
+   "text": "a geometric shape",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 121
+  },
+  {
+   "id": "unit",
+   "text": "a unit of length, weight or volume",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 282
+  },
+  {
+   "id": "currency",
+   "text": "a currency",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 408
+  },
+  {
+   "id": "crime",
+   "text": "a crime",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 155
+  },
+  {
+   "id": "party",
+   "text": "a social gathering or party",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 70
+  },
+  {
+   "id": "fallacy",
+   "text": "a mistake or error",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 80
+  },
+  {
+   "id": "humor",
+   "text": "a type of humour or joke",
+   "pack": "ideas",
+   "kind": "category",
+   "n": 77
+  },
+  {
+   "id": "happy",
+   "text": "a word meaning “happy”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 60
+  },
+  {
+   "id": "sad",
+   "text": "a word meaning “sad”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 70
+  },
+  {
+   "id": "big",
+   "text": "a word meaning “big”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 88
+  },
+  {
+   "id": "small",
+   "text": "a word meaning “small”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 54
+  },
+  {
+   "id": "angry",
+   "text": "a word meaning “angry”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 45
+  },
+  {
+   "id": "brave",
+   "text": "a word meaning “brave”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 46
+  },
+  {
+   "id": "afraid",
+   "text": "a word meaning “afraid”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 44
+  },
+  {
+   "id": "smart",
+   "text": "a word meaning “smart”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 25
+  },
+  {
+   "id": "stupid",
+   "text": "a word meaning “stupid”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 79
+  },
+  {
+   "id": "beautiful",
+   "text": "a word meaning “beautiful”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 31
+  },
+  {
+   "id": "ugly",
+   "text": "a word meaning “ugly”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 16
+  },
+  {
+   "id": "fast",
+   "text": "a word meaning “fast”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 39
+  },
+  {
+   "id": "slow",
+   "text": "a word meaning “slow”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 17
+  },
+  {
+   "id": "old",
+   "text": "a word meaning “old”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 64
+  },
+  {
+   "id": "new",
+   "text": "a word meaning “new”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 26
+  },
+  {
+   "id": "rich",
+   "text": "a word meaning “rich”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 15
+  },
+  {
+   "id": "poor",
+   "text": "a word meaning “poor”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 20
+  },
+  {
+   "id": "strong",
+   "text": "a word meaning “strong”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 31
+  },
+  {
+   "id": "weak",
+   "text": "a word meaning “weak”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 29
+  },
+  {
+   "id": "hot",
+   "text": "a word meaning “hot”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 38
+  },
+  {
+   "id": "cold",
+   "text": "a word meaning “cold”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 34
+  },
+  {
+   "id": "funny",
+   "text": "a word meaning “funny”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 41
+  },
+  {
+   "id": "boring",
+   "text": "a word meaning “boring”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 27
+  },
+  {
+   "id": "quiet",
+   "text": "a word meaning “quiet”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 18
+  },
+  {
+   "id": "loud",
+   "text": "a word meaning “loud”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 46
+  },
+  {
+   "id": "honest",
+   "text": "a word meaning “honest”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 24
+  },
+  {
+   "id": "evil",
+   "text": "a word meaning “evil”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 51
+  },
+  {
+   "id": "kind",
+   "text": "a word meaning “kind”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 37
+  },
+  {
+   "id": "proud",
+   "text": "a word meaning “proud”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 50
+  },
+  {
+   "id": "strange",
+   "text": "a word meaning “strange”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 40
+  },
+  {
+   "id": "dirty",
+   "text": "a word meaning “dirty”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 43
+  },
+  {
+   "id": "clean",
+   "text": "a word meaning “clean”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 22
+  },
+  {
+   "id": "difficult",
+   "text": "a word meaning “difficult”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 35
+  },
+  {
+   "id": "easy",
+   "text": "a word meaning “easy”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 17
+  },
+  {
+   "id": "important",
+   "text": "a word meaning “important”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 59
+  },
+  {
+   "id": "thin",
+   "text": "a word meaning “thin”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 54
+  },
+  {
+   "id": "fat",
+   "text": "a word meaning “fat”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 34
+  },
+  {
+   "id": "wet",
+   "text": "a word meaning “wet”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 41
+  },
+  {
+   "id": "dry",
+   "text": "a word meaning “dry”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 25
+  },
+  {
+   "id": "tired",
+   "text": "a word meaning “tired”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 42
+  },
+  {
+   "id": "calm",
+   "text": "a word meaning “calm”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 14
+  },
+  {
+   "id": "bright",
+   "text": "a word meaning “bright”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 61
+  },
+  {
+   "id": "dark",
+   "text": "a word meaning “dark”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 36
+  },
+  {
+   "id": "famous",
+   "text": "a word meaning “famous”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 19
+  },
+  {
+   "id": "friendly",
+   "text": "a word meaning “friendly”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 38
+  },
+  {
+   "id": "rude",
+   "text": "a word meaning “rude”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 28
+  },
+  {
+   "id": "shy",
+   "text": "a word meaning “shy”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 17
+  },
+  {
+   "id": "crazy",
+   "text": "a word meaning “crazy”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 70
+  },
+  {
+   "id": "good",
+   "text": "a word meaning “good”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 38
+  },
+  {
+   "id": "bad",
+   "text": "a word meaning “bad”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 48
+  },
+  {
+   "id": "drunk",
+   "text": "a word meaning “drunk”",
+   "pack": "shades",
+   "kind": "shades",
+   "n": 45
+  },
+  {
+   "id": "way-walk",
+   "text": "a way to walk",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 119
+  },
+  {
+   "id": "way-run",
+   "text": "a way to run",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 38
+  },
+  {
+   "id": "way-talk",
+   "text": "a way to speak",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 309
+  },
+  {
+   "id": "way-look",
+   "text": "a way to look at something",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 59
+  },
+  {
+   "id": "way-eat",
+   "text": "a way to eat",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 85
+  },
+  {
+   "id": "way-drink",
+   "text": "a way to drink",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 25
+  },
+  {
+   "id": "way-laugh",
+   "text": "a way to laugh",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 20
+  },
+  {
+   "id": "way-cry",
+   "text": "a way to cry",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 42
+  },
+  {
+   "id": "way-throw",
+   "text": "a way to throw",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 40
+  },
+  {
+   "id": "way-hit",
+   "text": "a way to hit someone or something",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 112
+  },
+  {
+   "id": "way-cut",
+   "text": "a way to cut",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 117
+  },
+  {
+   "id": "way-cook",
+   "text": "a way to cook food",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 76
+  },
+  {
+   "id": "way-steal",
+   "text": "a way to steal",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 46
+  },
+  {
+   "id": "way-jump",
+   "text": "a way to jump",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 31
+  },
+  {
+   "id": "way-kill",
+   "text": "a way to kill",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 84
+  },
+  {
+   "id": "way-criticize",
+   "text": "a way to criticise someone",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 97
+  },
+  {
+   "id": "way-praise",
+   "text": "a way to praise someone",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 59
+  },
+  {
+   "id": "way-deceive",
+   "text": "a way to trick or deceive",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 56
+  },
+  {
+   "id": "way-complain",
+   "text": "a way to complain",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 45
+  },
+  {
+   "id": "way-shout",
+   "text": "a way to shout",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 34
+  },
+  {
+   "id": "way-pull",
+   "text": "a way to pull",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 40
+  },
+  {
+   "id": "way-push",
+   "text": "a way to push",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 48
+  },
+  {
+   "id": "way-shake",
+   "text": "a way to shake or tremble",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 35
+  },
+  {
+   "id": "way-clean",
+   "text": "a way to clean something",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 51
+  },
+  {
+   "id": "way-annoy",
+   "text": "a way to annoy someone",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 52
+  },
+  {
+   "id": "way-move",
+   "text": "a way to move quickly",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 54
+  },
+  {
+   "id": "way-sing",
+   "text": "a way to make music with your voice",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 35
+  },
+  {
+   "id": "way-think",
+   "text": "a way to think",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 177
+  },
+  {
+   "id": "way-smile",
+   "text": "a way to make a face",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 23
+  },
+  {
+   "id": "way-break",
+   "text": "a way to break something",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 44
+  },
+  {
+   "id": "way-sleep",
+   "text": "a way to sleep or rest",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 26
+  },
+  {
+   "id": "way-ask",
+   "text": "a way to ask for something",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 86
+  },
+  {
+   "id": "way-argue",
+   "text": "a way to argue",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 39
+  },
+  {
+   "id": "way-persuade",
+   "text": "a way to persuade someone",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 48
+  },
+  {
+   "id": "way-injure",
+   "text": "a way to hurt someone",
+   "pack": "ways",
+   "kind": "ways",
+   "n": 75
+  },
+  {
+   "id": "wp-ology",
+   "text": "a word ending in “-ology”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 225
+  },
+  {
+   "id": "wp-phobia",
+   "text": "a word ending in “-phobia”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 37
+  },
+  {
+   "id": "wp-cracy",
+   "text": "a word ending in “-cracy”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 16
+  },
+  {
+   "id": "wp-archy",
+   "text": "a word ending in “-archy”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 13
+  },
+  {
+   "id": "wp-mancy",
+   "text": "a word ending in “-mancy”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 11
+  },
+  {
+   "id": "wp-cide",
+   "text": "a word ending in “-cide”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 36
+  },
+  {
+   "id": "wp-itis",
+   "text": "a word ending in “-itis”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 163
+  },
+  {
+   "id": "wp-phile",
+   "text": "a word ending in “-phile”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 20
+  },
+  {
+   "id": "wp-esque",
+   "text": "a word ending in “-esque”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 11
+  },
+  {
+   "id": "wp-graphy",
+   "text": "a word ending in “-graphy”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 88
+  },
+  {
+   "id": "wp-scope",
+   "text": "a word ending in “-scope”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 52
+  },
+  {
+   "id": "wp-meter",
+   "text": "a word ending in “-meter”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 126
+  },
+  {
+   "id": "wp-osis",
+   "text": "a word ending in “-osis”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 216
+  },
+  {
+   "id": "wp-ectomy",
+   "text": "a word ending in “-ectomy”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 52
+  },
+  {
+   "id": "wp-ous-quality",
+   "text": "an adjective ending in “-acious”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 27
+  },
+  {
+   "id": "wp-omni",
+   "text": "a word starting with “omni-”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 12
+  },
+  {
+   "id": "wp-pseudo",
+   "text": "a word starting with “pseudo-”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 22
+  },
+  {
+   "id": "wp-poly",
+   "text": "a word starting with “poly-”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 117
+  },
+  {
+   "id": "wp-mono",
+   "text": "a word starting with “mono-”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 112
+  },
+  {
+   "id": "wp-circum",
+   "text": "a word starting with “circum-”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 33
+  },
+  {
+   "id": "wp-hyper",
+   "text": "a word starting with “hyper-”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 103
+  },
+  {
+   "id": "wp-bene",
+   "text": "a word starting with “bene-”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 25
+  },
+  {
+   "id": "wp-mal",
+   "text": "a word starting with “mal-”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 90
+  },
+  {
+   "id": "wp-anti",
+   "text": "a word starting with “anti-”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 160
+  },
+  {
+   "id": "wp-micro",
+   "text": "a word starting with “micro-”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 84
+  },
+  {
+   "id": "wp-trans",
+   "text": "a word starting with “trans-”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 170
+  },
+  {
+   "id": "wp-vowels",
+   "text": "a word with all five vowels",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 870
+  },
+  {
+   "id": "wp-q-no-u",
+   "text": "a word with a “q” not followed by “u”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 15
+  },
+  {
+   "id": "wp-double-o",
+   "text": "a word with a double “o”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 1325
+  },
+  {
+   "id": "wp-x-word",
+   "text": "a word containing “x”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 1814
+  },
+  {
+   "id": "wp-z-word",
+   "text": "a word containing “z”",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 1914
+  },
+  {
+   "id": "wp-long",
+   "text": "a word with 15 or more letters",
+   "pack": "parts",
+   "kind": "pattern",
+   "n": 1656
+  }
+ ]
+}
